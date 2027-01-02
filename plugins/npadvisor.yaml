@@ -4,7 +4,7 @@ kind: Plugin
 metadata:
   name: npadvisor
 spec:
-  version: v0.2.0
+  version: v0.3.0
   homepage: https://github.com/kevinfinalboss/npadvisor
   shortDescription: Build NetworkPolicies from real traffic, safely
   description: |
@@ -23,31 +23,31 @@ spec:
   platforms:
     - selector:
         matchLabels: {os: linux, arch: amd64}
-      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.2.0/npadvisor_linux_amd64.tar.gz
-      sha256: 0837e803faf33fed76d03686dcee7966af4df1a1bff68c1fb1c610040b953d12
+      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.3.0/npadvisor_linux_amd64.tar.gz
+      sha256: d828c000ada3be20743b503fe79fec9bb320b7db68c4b0d8eb55ca561531eb4f
       bin: npadvisor
     - selector:
         matchLabels: {os: linux, arch: arm64}
-      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.2.0/npadvisor_linux_arm64.tar.gz
-      sha256: edf591174101779b7bf65e6c3d573bd2ef13fac87d9653bebbe9fd059915e192
+      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.3.0/npadvisor_linux_arm64.tar.gz
+      sha256: a2d3e035a9a02a0766deefb38289b11de99e4e546794329e2cd58c3bc7c496f6
       bin: npadvisor
     - selector:
         matchLabels: {os: darwin, arch: amd64}
-      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.2.0/npadvisor_darwin_amd64.tar.gz
-      sha256: 4b2a442b1c6d2ff7bfd040534863e70e1219b53cdd2f2a043642d886b749bab7
+      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.3.0/npadvisor_darwin_amd64.tar.gz
+      sha256: b7397272a51d0e1a0b140842ecfac5a50296ee0678c3145ea8fd14325cf06354
       bin: npadvisor
     - selector:
         matchLabels: {os: darwin, arch: arm64}
-      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.2.0/npadvisor_darwin_arm64.tar.gz
-      sha256: 596b305992e3ceca2e8d664a53bc4c3d415683a4ba79e75537b1ac4adf87c045
+      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.3.0/npadvisor_darwin_arm64.tar.gz
+      sha256: 2006cb16a16dfdaeda47d8f7bb0c0c2145fb30d23b712d401e4a4ff1847f118d
       bin: npadvisor
     - selector:
         matchLabels: {os: windows, arch: amd64}
-      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.2.0/npadvisor_windows_amd64.zip
-      sha256: c1e87296e62367d47cad7685e48b394e4fb7247249f1f9df188cda1733f1435c
+      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.3.0/npadvisor_windows_amd64.zip
+      sha256: 78f135283e0d59b5bef0d1c7caa94736d7b762915dc27ac88540ad9a140dba11
       bin: npadvisor.exe
     - selector:
         matchLabels: {os: windows, arch: arm64}
-      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.2.0/npadvisor_windows_arm64.zip
-      sha256: 9f9b700121c656519e0ab4d37bcd657ce9bb8648586ebbd9b1f692ae33a45b73
+      uri: https://github.com/kevinfinalboss/npadvisor/releases/download/v0.3.0/npadvisor_windows_arm64.zip
+      sha256: 20efea113fda51015c6395c3044599de680bb1043fd105a70cda08444c982ef3
       bin: npadvisor.exe
